@@ -1,4 +1,4 @@
-#BÀI TẬP
+# BÀI TẬP
 
 ### Câu 1 (1 điểm): Phương thức lưu trữ dữ liệu cục bộ
 
@@ -119,7 +119,3 @@ Lưu trữ cục bộ có những lợi ích như:
 3. Giảm số lần kết nối đến Server.
 4. Hạn chế mất dữ liệu khi ứng dụng bị đóng.
 5. Giúp người dùng sử dụng ứng dụng thuận tiện hơn.
-
-**Kết luận:**
-
-Lưu trữ cục bộ là một phần quan trọng trong việc xây dựng ứng dụng di động. Nó giúp dữ liệu được lưu an toàn hơn, truy xuất nhanh và hỗ trợ ứng dụng hoạt động tốt ngay cả khi không có kết nối mạng.
