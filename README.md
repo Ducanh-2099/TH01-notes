@@ -77,12 +77,12 @@ Quét mã QR bằng Expo Go để chạy ứng dụng trên điện thoại.
 
 ### Danh sách ghi chú
 
-Thêm ảnh chụp màn hình tại đây.
+<img width="869" height="1883" alt="image" src="https://github.com/user-attachments/assets/17e72515-e274-4ea3-905a-880311af3f01" />
 
 ### Chi tiết ghi chú
 
-Thêm ảnh chụp màn hình tại đây.
+<img width="869" height="1883" alt="image" src="https://github.com/user-attachments/assets/1e1907da-64e4-4831-9ded-600fc84dfad2" />
 
 ### Biểu mẫu nhập ghi chú
 
-Thêm ảnh chụp màn hình tại đây.
+<img width="869" height="1883" alt="image" src="https://github.com/user-attachments/assets/d82dada5-acd7-40ee-97a7-9e9076345b02" />
