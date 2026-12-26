@@ -28,7 +28,6 @@ Xây dựng ứng dụng ghi chú NoteApp bằng React Native và Expo.
 ## 4. Cấu trúc thư mục
 
 ```text
-TH01/
 ├── App.js
 ├── components/
 │   ├── Header.js
